@@ -5,7 +5,7 @@
             "name": "FilmRecipeLab: ejecutar WPF",
             "type": "coreclr",
             "request": "launch",
-            "program": "${workspaceFolder}/src/FilmRecipeLab.Presentation/bin/Debug/net8.0-windows/win-x64/FilmRecipeLab.exe",
+            "program": "${workspaceFolder}/src/FilmRecipeLab.Presentation/bin/Debug/net10.0-windows/win-x64/FilmRecipeLab.exe",
             "cwd": "${workspaceFolder}",
             "preLaunchTask": "FilmRecipeLab: compilar solución",
             "stopAtEntry": false,

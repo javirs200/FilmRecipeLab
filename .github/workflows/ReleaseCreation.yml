@@ -23,10 +23,10 @@ jobs:
       - name: Descargar código
         uses: actions/checkout@v7
 
-      - name: Configurar .NET 8
+      - name: Configurar .NET 10
         uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: 8.0.x
+          dotnet-version: 10.0.x
 
       - name: Validar versión
         shell: pwsh

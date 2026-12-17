@@ -8,7 +8,7 @@ El proyecto está limitado intencionadamente a la X-T50. No busca soportar otras
 
 ## Estado actual
 
-- Aplicación WPF sobre C#/.NET 8 con tema oscuro.
+- Aplicación WPF sobre C#/.NET 10 con tema oscuro.
 - Lectura de uno o varios perfiles `.FP1`.
 - Modelo tipado específico para los parámetros editables de la X-T50.
 - Creación de recetas X-T50 desde cero con valores iniciales listos para editar.
