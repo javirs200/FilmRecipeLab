@@ -21,10 +21,10 @@ jobs:
 
     steps:
       - name: Descargar código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configurar .NET 8
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 8.0.x
 
@@ -70,7 +70,7 @@ jobs:
           Set-Content -Path $releaseNotesPath -Value $releaseNotes -Encoding utf8
 
       - name: Crear release de GitHub
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ env.RELEASE_TAG }}
           name: FilmRecipe Lab ${{ env.RELEASE_TAG }}
