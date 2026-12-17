@@ -7,8 +7,7 @@
             "command": "dotnet",
             "args": [
                 "build",
-                "${workspaceFolder}/FilmRecipeLab.sln",
-                "-p:EnableProjectDataOnBuild=false"
+                "${workspaceFolder}/FilmRecipeLab.sln"
             ],
             "problemMatcher": "$msCompile",
             "group": {
@@ -22,8 +21,7 @@
             "command": "dotnet",
             "args": [
                 "build",
-                "${workspaceFolder}/FilmRecipeLab.sln",
-                "-p:EnableProjectDataOnBuild=false"
+                "${workspaceFolder}/FilmRecipeLab.sln"
             ],
             "problemMatcher": "$msCompile"
         },
@@ -33,8 +31,7 @@
             "command": "dotnet",
             "args": [
                 "test",
-                "${workspaceFolder}/FilmRecipeLab.sln",
-                "-p:EnableProjectDataOnBuild=false"
+                "${workspaceFolder}/FilmRecipeLab.sln"
             ],
             "problemMatcher": "$msCompile",
             "group": "test"
@@ -54,7 +51,6 @@
                 "true",
                 "-p:PublishSingleFile=true",
                 "-p:IncludeNativeLibrariesForSelfExtract=true",
-                "-p:EnableProjectDataOnBuild=false",
                 "-o",
                 "${workspaceFolder}/publish/FilmRecipeLab"
             ],
