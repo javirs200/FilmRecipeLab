@@ -11,6 +11,9 @@
 TestResults/
 coverage/
 
+#plain text terminal exit copied by hand
+lastExecution.log
+
 # OS files
 .DS_Store
 Thumbs.db
