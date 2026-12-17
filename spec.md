@@ -1,8 +1,8 @@
 # FilmRecipe Lab
 
 ## Versión vigente
-- Versión de la aplicación: `1.3.1`.
-- La versión del ejecutable se define en `FilmRecipeLab.Presentation.csproj`; la etiqueta de release correspondiente es `v1.3.1`.
+- Versión de la aplicación: `1.3.2`.
+- La versión del ejecutable se define en `FilmRecipeLab.Presentation.csproj`; la etiqueta de release correspondiente es `v1.3.2`.
 
 ## Objetivo
 - Aplicación de escritorio para gestionar y editar recetas de la Fujifilm X-T50.

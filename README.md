@@ -2,7 +2,7 @@
 
 Aplicación de escritorio para Windows 11 destinada a gestionar, editar y exportar recetas de la Fujifilm X-T50 almacenadas en perfiles `.FP1` de Fujifilm RAW Studio.
 
-**Versión actual: 1.3.1**
+**Versión actual: 1.3.2**
 
 El proyecto está limitado intencionadamente a la X-T50. No busca soportar otras cámaras Fujifilm.
 
@@ -114,7 +114,6 @@ dotnet publish src/FilmRecipeLab.Presentation/FilmRecipeLab.Presentation.csproj 
 ```
 
 ## Crear una release desde GitHub
-
 1. Ejecuta `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\Prepare-Release.ps1 -Version X.Y.Z` para actualizar la versión y crear la sección de notas.
 2. Completa las notas de esa versión en `Resources/ReleaseNotes.md`.
 3. Abre **Actions > Crear release**, pulsa **Run workflow** e introduce la versión sin prefijo `v`.

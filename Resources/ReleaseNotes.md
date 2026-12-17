@@ -2,6 +2,12 @@
 
 Cada release usa únicamente el contenido situado bajo el encabezado cuya versión coincide con el input del workflow. Añade una nueva sección por versión antes de publicar.
 
+## 1.3.2
+
+- Updated release creation workflow , for remove use of deprecated node version
+- update runtime to dotnet 10
+- Fix ui for display 3 digits versions
+
 ## 1.3.1
 
 ### Añadido
