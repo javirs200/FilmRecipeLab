@@ -99,6 +99,14 @@ publish/FilmRecipeLab/FilmRecipeLab.exe
 
 Este ejecutable incluye el runtime necesario y puede ejecutarse directamente en Windows 11 sin usar `dotnet run`. La carpeta `publish/` está excluida de Git.
 
+El icono está integrado en el `.exe`, por lo que no necesitas descargar ningún archivo adicional. Para añadir la app a Inicio sin instalarla:
+
+1. Guarda `FilmRecipeLab.exe` en una carpeta permanente; si lo mueves o borras después, el acceso directo dejará de funcionar.
+2. Haz clic derecho en el `.exe` y selecciona **Crear acceso directo** (en Windows 11, puede estar dentro de **Mostrar más opciones**).
+3. Haz clic derecho en el acceso directo creado y selecciona **Anclar a Inicio**.
+
+El acceso directo de Inicio utilizará el icono integrado en el ejecutable.
+
 Para publicar desde PowerShell:
 
 ```powershell

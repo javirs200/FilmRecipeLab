@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:FilmRecipeLab.Presentation"
         mc:Ignorable="d"
-        Title="FilmRecipe Lab" Height="720" Width="1100" MinHeight="600" MinWidth="900"
+        Title="FilmRecipe Lab" Icon="Assets/FilmRecipeLab.ico" Height="720" Width="1100" MinHeight="600" MinWidth="900"
         Background="{StaticResource AppBackgroundBrush}" Foreground="{StaticResource PrimaryTextBrush}">
     <Window.Resources>
         <local:NumericValueConverter x:Key="NumericValueConverter" />
