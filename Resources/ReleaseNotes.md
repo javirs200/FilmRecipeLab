@@ -2,6 +2,11 @@
 
 Cada release usa únicamente el contenido situado bajo el encabezado cuya versión coincide con el input del workflow. Añade una nueva sección por versión antes de publicar.
 
+## 1.3.1
+
+### Añadido
+- Añadido un icono integrado en el ejecutable y en la ventana principal.
+
 ## 1.3
 
 ### Añadido

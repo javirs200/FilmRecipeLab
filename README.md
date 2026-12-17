@@ -2,7 +2,7 @@
 
 Aplicación de escritorio para Windows 11 destinada a gestionar, editar y exportar recetas de la Fujifilm X-T50 almacenadas en perfiles `.FP1` de Fujifilm RAW Studio.
 
-**Versión actual: 1.3**
+**Versión actual: 1.3.1**
 
 El proyecto está limitado intencionadamente a la X-T50. No busca soportar otras cámaras Fujifilm.
 
@@ -115,15 +115,9 @@ dotnet publish src/FilmRecipeLab.Presentation/FilmRecipeLab.Presentation.csproj 
 
 ## Crear una release desde GitHub
 
-1. Añade en `Resources/ReleaseNotes.md` un apartado `## X.Y` con los cambios de esa versión.
-2. Abre la pestaña **Actions** del repositorio y selecciona **Crear release**.
-<<<<<<< HEAD
-3. Pulsa **Run workflow**, elige la rama y escribe la versión sin prefijo `v` (por ejemplo, `1.2`).
-4. Pulsa **Run workflow** para ejecutar las pruebas, publicar el ejecutable autónomo y crear una release con la etiqueta `v1.2`.
-=======
-3. Pulsa **Run workflow**, elige la rama y escribe la versión sin prefijo `v` (por ejemplo, `1.3`).
-4. Pulsa **Run workflow** para ejecutar las pruebas, publicar el ejecutable autónomo y crear una release con la etiqueta `v1.3`.
->>>>>>> 167811fcbb5f67d4923b3f0dd669f47f80af193f
+1. Ejecuta `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\Prepare-Release.ps1 -Version X.Y.Z` para actualizar la versión y crear la sección de notas.
+2. Completa las notas de esa versión en `Resources/ReleaseNotes.md`.
+3. Abre **Actions > Crear release**, pulsa **Run workflow** e introduce la versión sin prefijo `v`.
 
 El body de cada release se extrae de su sección correspondiente en `Resources/ReleaseNotes.md`; si no existe o está vacía, el workflow falla antes de crear la release. El archivo `FilmRecipeLab.exe` quedará adjunto. Usa una sección y una versión nuevas para cada publicación.
 
