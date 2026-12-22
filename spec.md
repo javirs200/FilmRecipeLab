@@ -139,3 +139,72 @@ El selector muestra nombres de cámara y mantiene el código interno de `FilmSim
 | `BYe` | Monochrome Yellow |
 | `BG` | Monochrome Green |
 | `Sepia` | Sepia |
+
+
+# Orden de opciones en el menu de la xt50 
+- simulacion pelicula 
+- color monocormatico (wc , mg)
+- efecto granulado
+- efecto color chrome
+- color azul xf cromo
+- efecto piel suave (casi siempre en "no") - no lo suelo usar
+- equilibrio blanco
+- rango dinamico
+- prioridad rango dinamico (casi siempre en "no") - no lo suelen mencionar
+- Cruva de tono ( Highlight , Shadow  )
+- color 
+- nitidez
+- reduccion de ruido iso alto
+- claridad
+
+# ejemplo receta fujix weekely
+Name : Pushed Analog
+Film Simulation: Reala Ace
+Dynamic Range: DR200
+Grain Effect: Strong, Small
+Color Chrome Effect: Strong
+Color Chrome FX Blue: Strong
+White Balance: Fluorescent 1, -3 Red & -2 Blue
+Highlight: +1.5
+Shadow: +2
+Color: +4
+Sharpness: -1
+High ISO NR: -4
+Clarity: -3
+ISO: Auto, up to ISO 6400
+Exposure Compensation: +1/3 to +2/3 (typically)
+
+# ejemplo receta Filmrecipebase.com
+Camera settings
+Film Simulation	Acros
+Dynamic Range	400
+Grain Effect	Weak
+Grain Size	0
+Color Chrome FX	—
+Color Chrome FX Blue	—
+White Balance	Auto
+WB Kelvin	—
+WB Shift Red	4
+WB Shift Blue	9
+Highlight	-1
+Shadow	0
+Color	0
+Sharpness	0
+Clarity	-2
+High ISO NR	-4
+
+# ejemplo receta film.recipes
+Fujicolor Daily Film Recipe Settings
+Film Simulation	Classic Negative
+Grain Effect	Weak, Small
+Col. Chr. Effect	Weak
+Col. Chr. Blue	Off
+White Balance	Auto, +4 Red, ‑5 Blue
+Dynamic Range	DR400
+Highlights	0.5
+Shadows	‑2
+Colour	2
+Sharpness	‑2
+ISO N.R.	‑4
+Clarity	0
+EV Comp.	0

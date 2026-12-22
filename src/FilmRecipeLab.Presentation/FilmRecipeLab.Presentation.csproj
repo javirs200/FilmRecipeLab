@@ -4,6 +4,7 @@
     <ProjectReference Include="..\FilmRecipeLab.Application\FilmRecipeLab.Application.csproj" />
     <ProjectReference Include="..\FilmRecipeLab.Infrastructure\FilmRecipeLab.Infrastructure.csproj" />
     <Resource Include="Assets\FilmRecipeLab.ico" />
+    <Resource Include="Assets\FilmRecipeLab.png" />
   </ItemGroup>
 
   <PropertyGroup>

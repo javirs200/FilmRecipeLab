@@ -4,16 +4,18 @@
              xmlns:local="clr-namespace:FilmRecipeLab.Presentation"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-        <SolidColorBrush x:Key="AppBackgroundBrush" Color="#171A1F" />
-        <SolidColorBrush x:Key="PanelBackgroundBrush" Color="#20252C" />
-        <SolidColorBrush x:Key="ControlBackgroundBrush" Color="#292F38" />
-        <SolidColorBrush x:Key="ControlBorderBrush" Color="#404854" />
-        <SolidColorBrush x:Key="PrimaryTextBrush" Color="#F0F3F7" />
-        <SolidColorBrush x:Key="SecondaryTextBrush" Color="#AEB7C3" />
-        <SolidColorBrush x:Key="AccentBrush" Color="#4C91E6" />
-        <SolidColorBrush x:Key="ButtonHoverBrush" Color="#35485D" />
-        <SolidColorBrush x:Key="ButtonPressedBrush" Color="#26384B" />
-        <SolidColorBrush x:Key="TooltipBackgroundBrush" Color="#252B33" />
+        <SolidColorBrush x:Key="AppBackgroundBrush" Color="#101827" />
+        <SolidColorBrush x:Key="PanelBackgroundBrush" Color="#182238" />
+        <SolidColorBrush x:Key="ControlBackgroundBrush" Color="#22304A" />
+        <SolidColorBrush x:Key="ControlBorderBrush" Color="#3F506A" />
+        <SolidColorBrush x:Key="PrimaryTextBrush" Color="#FFF1C7" />
+        <SolidColorBrush x:Key="SecondaryTextBrush" Color="#C2C9D2" />
+        <SolidColorBrush x:Key="AccentBrush" Color="#2FA66A" />
+        <SolidColorBrush x:Key="AccentLightBrush" Color="#F1C27D" />
+        <SolidColorBrush x:Key="AccentRedBrush" Color="#D94F46" />
+        <SolidColorBrush x:Key="ButtonHoverBrush" Color="#2B7451" />
+        <SolidColorBrush x:Key="ButtonPressedBrush" Color="#1C593B" />
+        <SolidColorBrush x:Key="TooltipBackgroundBrush" Color="#1A2233" />
 
         <Style TargetType="Window">
             <Setter Property="Background" Value="{StaticResource AppBackgroundBrush}" />
@@ -176,11 +178,11 @@
             <Setter Property="BorderThickness" Value="0" />
             <Style.Triggers>
                 <Trigger Property="IsHighlighted" Value="True">
-                    <Setter Property="Background" Value="#314A66" />
+                    <Setter Property="Background" Value="#285B44" />
                     <Setter Property="Foreground" Value="{StaticResource PrimaryTextBrush}" />
                 </Trigger>
                 <Trigger Property="IsSelected" Value="True">
-                    <Setter Property="Background" Value="#4C91E6" />
+                    <Setter Property="Background" Value="#2FA66A" />
                     <Setter Property="Foreground" Value="{StaticResource PrimaryTextBrush}" />
                 </Trigger>
             </Style.Triggers>
@@ -199,11 +201,11 @@
             <Setter Property="Padding" Value="5,3" />
             <Style.Triggers>
                 <Trigger Property="IsSelected" Value="True">
-                    <Setter Property="Background" Value="#314A66" />
+                    <Setter Property="Background" Value="#24543F" />
                     <Setter Property="Foreground" Value="{StaticResource PrimaryTextBrush}" />
                 </Trigger>
                 <Trigger Property="IsMouseOver" Value="True">
-                    <Setter Property="Background" Value="#293846" />
+                    <Setter Property="Background" Value="#26384F" />
                 </Trigger>
             </Style.Triggers>
         </Style>

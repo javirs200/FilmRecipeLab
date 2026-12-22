@@ -35,6 +35,31 @@ public sealed class Fp1RecipeReaderTests
         Assert.Equal(0.33m, recipe.ExposureBias);
     }
 
+    [Theory]
+    [InlineData("", "AUTO")]
+    [InlineData("100", "100")]
+    [InlineData("200", "200")]
+    [InlineData("400", "400")]
+    [InlineData("DR100", "100")]
+    [InlineData("DR200", "200")]
+    [InlineData("DR400", "400")]
+    public void Read_Normalizes_Dynamic_Range_For_ComboBox(string xmlValue, string expected)
+    {
+        var xml = $$"""
+            <ConversionProfile>
+              <PropertyGroup device="X-T50" version="X-T50_0100" label="TestRecipe">
+                <FilmSimulation>Provia</FilmSimulation>
+                <DynamicRange>{{xmlValue}}</DynamicRange>
+              </PropertyGroup>
+            </ConversionProfile>
+            """;
+
+        using var source = new MemoryStream(Encoding.UTF8.GetBytes(xml));
+        var recipe = new Fp1RecipeReader().Read(source);
+
+        Assert.Equal(expected, recipe.DynamicRange);
+    }
+
     [Fact]
     public void Read_Rejects_Unsupported_Camera()
     {

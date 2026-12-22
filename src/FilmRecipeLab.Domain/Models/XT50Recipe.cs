@@ -27,7 +27,7 @@ public sealed class XT50Recipe : INotifyPropertyChanged
         this.properties = new Dictionary<string, string?>(properties, StringComparer.Ordinal);
 
         FilmSimulation = GetRequiredProperty("FilmSimulation");
-        DynamicRange = GetRequiredProperty("DynamicRange");
+        DynamicRange = NormalizeDynamicRange(GetRequiredProperty("DynamicRange"));
         ExposureBias = ParseExposureBias(GetProperty("ExposureBias"));
         HighlightTone = ParseDecimal("HighlightTone");
         ShadowTone = ParseDecimal("ShadowTone");
@@ -83,7 +83,11 @@ public sealed class XT50Recipe : INotifyPropertyChanged
 
     public string FilmSimulation { get => filmSimulation; set => SetProperty(ref filmSimulation, value); }
 
-    public string DynamicRange { get => dynamicRange; set => SetProperty(ref dynamicRange, value); }
+    public string DynamicRange
+    {
+        get => dynamicRange;
+        set => SetProperty(ref dynamicRange, NormalizeDynamicRange(value));
+    }
 
     public decimal? ExposureBias { get => exposureBias; set => SetProperty(ref exposureBias, value); }
 
@@ -272,6 +276,26 @@ public sealed class XT50Recipe : INotifyPropertyChanged
             out var value)
             ? value
             : null;
+    }
+
+    private static string NormalizeDynamicRange(string? value)
+    {
+        if (string.IsNullOrWhiteSpace(value))
+        {
+            return "AUTO";
+        }
+
+        var normalized = value.Trim();
+        if (normalized.StartsWith("DR", StringComparison.OrdinalIgnoreCase))
+        {
+            normalized = normalized[2..].Trim();
+        }
+
+        return normalized is "100" or "200" or "400"
+            ? normalized
+            : string.Equals(normalized, "AUTO", StringComparison.OrdinalIgnoreCase)
+                ? "AUTO"
+                : normalized;
     }
 
     private static decimal? ParseExposureBias(string? value)

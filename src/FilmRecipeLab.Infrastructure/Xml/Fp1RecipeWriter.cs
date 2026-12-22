@@ -30,7 +30,9 @@ public sealed class Fp1RecipeWriter : IXT50RecipeWriter
         var properties = new Dictionary<string, string?>(recipe.Properties, StringComparer.Ordinal)
         {
             ["FilmSimulation"] = recipe.FilmSimulation,
-            ["DynamicRange"] = recipe.DynamicRange,
+            ["DynamicRange"] = string.Equals(recipe.DynamicRange, "AUTO", StringComparison.OrdinalIgnoreCase)
+                ? string.Empty
+                : recipe.DynamicRange,
             ["ExposureBias"] = FormatExposureBias(recipe.ExposureBias),
             ["HighlightTone"] = FormatDecimal(recipe.HighlightTone),
             ["ShadowTone"] = FormatDecimal(recipe.ShadowTone),

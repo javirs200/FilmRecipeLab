@@ -1,4 +1,4 @@
-﻿using System.IO;
+using System.IO;
 using System.Windows;
 using System.Windows.Input;
 using FilmRecipeLab.Domain.Models;
@@ -48,7 +48,7 @@ public partial class MainWindow : Window
                 code == "Temperature" ? "Kelvin fijo (Fixed Kelvin)" : code))
             .ToArray();
 
-    public static IReadOnlyList<string> DynamicRanges { get; } = new[] { "100", "200", "400" };
+    public static IReadOnlyList<string> DynamicRanges { get; } = new[] { "AUTO", "100", "200", "400" };
 
     public static IReadOnlyList<string> ColorSpaces { get; } = new[] { "sRGB", "AdobeRGB" };
 

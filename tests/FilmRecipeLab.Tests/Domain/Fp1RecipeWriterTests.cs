@@ -63,6 +63,22 @@ public sealed class Fp1RecipeWriterTests
     }
 
     [Fact]
+    public void Write_Preserves_Auto_Dynamic_Range_As_Empty_Element()
+    {
+        var recipe = XT50Recipe.CreateDefault();
+        recipe.DynamicRange = "AUTO";
+
+        using var output = new MemoryStream();
+        new Fp1RecipeWriter().Write(recipe, output);
+        output.Position = 0;
+
+        var exported = new Fp1RecipeReader().Read(output);
+
+        Assert.Equal("AUTO", exported.DynamicRange);
+        Assert.Equal(string.Empty, exported.GetProperty("DynamicRange"));
+    }
+
+    [Fact]
     public void Write_Formats_Negative_ExposureBias()
     {
         const string xml = """
