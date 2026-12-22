@@ -80,7 +80,8 @@
             </GroupBox>
 
             <ScrollViewer Grid.Column="2" VerticalScrollBarVisibility="Auto" Background="{StaticResource AppBackgroundBrush}">
-                <StackPanel DataContext="{Binding SelectedRecipe}">
+                <!-- Propiedades editables de la receta seleccionada -->
+                <StackPanel DataContext="{Binding SelectedRecipe}"> 
                     <TextBlock Text="Editor de receta" FontSize="22" FontWeight="SemiBold" Margin="0,0,0,16" />
 
                     <GroupBox Header="Identidad" Margin="0,0,0,12">
@@ -204,6 +205,42 @@
                             </StackPanel>
                             <TextBlock Grid.Row="3" Text="Espacio de color" VerticalAlignment="Center" Margin="0,0,12,0" />
                             <ComboBox Grid.Row="3" Grid.Column="1" ItemsSource="{x:Static local:MainWindow.ColorSpaces}" SelectedItem="{Binding ColorSpace}" />
+                        </Grid>
+                    </GroupBox>
+
+                    <GroupBox Header="Color monocromático" Margin="0,12,0,0">
+                        <GroupBox.Style>
+                            <Style TargetType="GroupBox">
+                                <Setter Property="Visibility" Value="Collapsed" />
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="Acros"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="AcrosYe"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="AcrosG"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="AcrosR"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="BW"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="BYe"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="BG"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                    <DataTrigger Binding="{Binding FilmSimulation}" Value="Sepia"><Setter Property="Visibility" Value="Visible" /></DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </GroupBox.Style>
+                        <Grid Margin="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="180" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="180" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="Cálido / frío (WC)" VerticalAlignment="Center" Margin="0,0,12,0" />
+                            <StackPanel Grid.Column="1">
+                                <Slider Minimum="-18" Maximum="18" TickFrequency="1" IsSnapToTickEnabled="True" Value="{Binding BlackImageTone, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource NumericValueConverter}}" />
+                                <TextBlock Text="{Binding BlackImageTone}" HorizontalAlignment="Center" />
+                            </StackPanel>
+                            <TextBlock Grid.Column="2" Text="Magenta / verde (MG)" VerticalAlignment="Center" Margin="8,0,12,0" />
+                            <StackPanel Grid.Column="3">
+                                <Slider Minimum="-18" Maximum="18" TickFrequency="1" IsSnapToTickEnabled="True" Value="{Binding MonochromaticColorRedGreen, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, Converter={StaticResource NumericValueConverter}}" />
+                                <TextBlock Text="{Binding MonochromaticColorRedGreen}" HorizontalAlignment="Center" />
+                            </StackPanel>
                         </Grid>
                     </GroupBox>
 

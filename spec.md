@@ -99,8 +99,10 @@ Parámetros de captura conservados en el perfil, pero inicialmente fuera del edi
 
 `DigitalTeleConv` se conserva en el XML por compatibilidad, pero la aplicación lo fuerza siempre a `OFF` y no lo muestra como un parámetro editable.
 
-
-Películas que aceptan `BlackImageTone` y `MonochromaticColor_RG` según los perfiles aportados:
+## Opciones para `color monocormatico`
+- `BlackImageTone` en algunas webs aparece como `WC`  (Warm Cool , Calido frio)
+- `MonochromaticColor_RG` en algunas webs aparece como `MG`  (Magenta Green , Magenta Verde)
+-Películas que aceptan `BlackImageTone` y `MonochromaticColor_RG` según los perfiles aportados:
 `Acros`,`AcrosYe`,`AcrosG`,`AcrosR`,`BW`,`BYe`,`BG`,`Sepia`
 
 ### Nombres de recetas observados
