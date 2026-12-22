@@ -2,13 +2,13 @@
 
 Aplicación de escritorio para Windows 11 destinada a gestionar, editar y exportar recetas de la Fujifilm X-T50 almacenadas en perfiles `.FP1` de Fujifilm RAW Studio.
 
-**Versión actual: 1.3.2**
+**Versión actual: 1.4**
 
 El proyecto está limitado intencionadamente a la X-T50. No busca soportar otras cámaras Fujifilm.
 
 ## Estado actual
 
-- Aplicación WPF sobre C#/.NET 10 con tema oscuro.
+- Aplicación WPF sobre C#/.NET 10 con tema oscuro inspirado en la paleta verde, crema y azul del icono.
 - Lectura de uno o varios perfiles `.FP1`.
 - Modelo tipado específico para los parámetros editables de la X-T50.
 - Creación de recetas X-T50 desde cero con valores iniciales listos para editar.
@@ -17,20 +17,23 @@ El proyecto está limitado intencionadamente a la X-T50. No busca soportar otras
 - Carpeta configurable que se carga automáticamente al iniciar la aplicación.
 - Ruta predeterminada de RAW STUDIO: `%LOCALAPPDATA%\com.fujifilm.denji\X_RAW_STUDIO\X-T50\X-T50_0100`.
 - Recarga manual de perfiles externos mediante el botón con icono de actualizar.
+- Editor reorganizado siguiendo el orden habitual de la X-T50 y de las fichas de recetas: simulación, color monocromático, grano, Color Chrome, balance de blancos, rango dinámico, curva de tono, color, nitidez, reducción de ruido y claridad.
 - Edición visual mediante controles deslizantes y campos opcionales.
 - Balance de blancos agrupado con temperatura Kelvin y desplazamientos `WB Shift R` y `WB Shift B`.
 - `Temperature` se muestra como `Kelvin fijo (Fixed Kelvin)` para asociarlo con recetas externas.
 - Controles para `Color Chrome FX` y `Color Chrome FX Blue`, con niveles `OFF`, `WEAK` y `STRONG`.
+- Rango dinámico editable con opciones `AUTO`, `100`, `200` y `400`.
+- `<DynamicRange/>` se interpreta como `AUTO` al cargarlo y se conserva como elemento vacío al exportarlo.
 - `ExposureBias` mostrado como fracciones como `1/3`, `2/3` o `1 1/3`, mientras se conserva internamente como valor decimal.
 - Lista que muestra nombre y archivo `.FP1` asociado.
-- Marca azul en las recetas con cambios pendientes de actualizar o guardar.
+- Marca roja en las recetas con cambios pendientes de actualizar o guardar.
 - `Guardar copia nueva` crea un archivo nuevo sin modificar el original.
 - `Actualizar` sobrescribe el archivo seleccionado, previa confirmación.
 - `Quitar` y `Supr` eliminan el archivo seleccionado, previa confirmación.
 
 ## Vista Previa
 
-![FilmRecipe Lab 1.3](docs/screenshots/Main-Window.png)
+![FilmRecipe Lab 1.4](docs/screenshots/Main-Window.png)
 
 ## Uso
 

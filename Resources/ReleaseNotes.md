@@ -2,6 +2,20 @@
 
 Cada release usa únicamente el contenido situado bajo el encabezado cuya versión coincide con el input del workflow. Añade una nueva sección por versión antes de publicar.
 
+## 1.4
+
+### Añadido
+- Nueva paleta visual inspirada en el icono de FilmRecipe Lab: fondo azul oscuro, acentos verdes, texto crema y dorado.
+- Opción `AUTO` en el selector de rango dinámico.
+
+### Mejorado
+- Reorganizado el editor para seguir un orden más cercano al menú de la X-T50 y al formato habitual de las recetas compartidas.
+- Separadas las secciones de curva de tono, color, nitidez, reducción de ruido y claridad para facilitar la lectura.
+- Añadido el logo al encabezado de la aplicación.
+- Normalizados los valores `DR100`, `DR200` y `DR400` a `100`, `200` y `400` para que el selector muestre correctamente la selección cargada.
+- Corregida la carga inicial y la recarga de recetas con rango dinámico; la selección ya no queda en blanco al cambiar o refrescar perfiles.
+- `<DynamicRange/>` se lee como `AUTO` y se vuelve a exportar como elemento vacío, conservando la receta de la cámara sin modificar su formato XML.
+
 ## 1.3.2
 
 - Updated release creation workflow , for remove use of deprecated node version
